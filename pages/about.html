@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style-about.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <title>About</title>
+</head>
+
+<body>
+    <div class="container" id="divNav">
+    <nav>
+      <ul class="navigation" id="topNav">
+        <li class="logo"><a href="../index.html"><img src="../images/Logo_Black.png" alt="Logo"></a></li>
+        <li class="menuItems"><a href="about.html">About Me</a></li>
+        <li class="has-submenu menuItems">
+          <a href="../index.html#sectionServices">Services</a>
+          <ul class="servicessubmenu">
+            <li><a href="private.html">Private Lesson</a></li>
+            <li><a href="group.html">Group Lesson</a></li>
+            <li><a href="discussion.html">Discussion</a></li>
+            <li><a href="homework.html">Homework Help</a></li>
+          </ul>
+        </li>
+        <li class="menuItems"><a href="pricing.html">Pricing</a></li>
+        <li class="menuItems"><a href="../index.html#sectionTestimonial">Testimonials</a></li>
+        <li class="menuItems"><a href="contact.html">Contact Me</a></li>
+        <li class="barIcon"><a href="javascript:void(0);" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+          </a></li>
+
+      </ul>
+    </nav>
+  </div>
+    <main class="contentarea">
+        <div class="about">
+            <img src="../images/About_Me_Page.jpeg" alt="About Me Image">
+            <p>
+                My name is Farshana, and I’m a passionate French tutor with over 4 years of experience. I’ve been
+                teaching French to students of all ages, helping them grow their confidence and fluency in the
+                language.
+
+                <br>
+                <br>
+                I offer personalized one-on-one lessons, group classes, and casual conversation practice. Each
+                learning plan is tailored to suit the student’s individual goals, whether for academics, work, or
+                personal interest.
+
+                Whether you're a student preparing for exams, a professional needing French for work, or simply
+                curious about the language, I’ll help you find the right approach that fits your needs.
+
+                <br>
+                <br>
+                I lived in France from birth until the age of 27, which gave me a deep connection to both the
+                language and culture. Thanks to my multicultural background, I grew up speaking three languages —
+                French, Tamil, and English — which shaped my passion for language and inspired me to share it with
+                others.
+
+                In addition to tutoring, I also hold a Master’s degree in Computer Science.
+
+                <br>
+                <br>
+                Ready to start learning French with confidence? Contact me to book your first session — I’d love to
+                support you on your language journey!
+
+
+            </p>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="menuQuickLinks">
+            <ul>
+                <li><a href="../index.html"><img src="../images/Logo_Pink.png" alt="Logo"></a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="../index.html#sectionServices">Services</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="../index.html#sectionTestimonial">Testimonials</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+                <li>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </li>
+            </ul>
+        </div>
+        <div class="otherQuickLinks">
+            <ul>
+                <li><a href="#">&copy; 2025 Learn With Farshana. All rights reserved.</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+<script>
+function myFunction() {
+
+   var x = document.getElementById("divNav");
+  if (x.className === "container") {
+    x.className += " responsive";
+  } else {
+    x.className = "navigation";
+  }
+
+  var x = document.getElementById("topNav");
+  if (x.className === "navigation") {
+    x.className += " responsive";
+  } else {
+    x.className = "navigation";
+  }
+
+  var x = document.getElementById("mainSec");
+  if (x.className === "contentarea") {
+    x.className += " responsive";
+  } else {
+    x.className = "navigation";
+  }
+
+}
+</script>
+
+</html>

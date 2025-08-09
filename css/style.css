@@ -1,0 +1,518 @@
+    * {
+        box-sizing: content-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        display: flex;
+        flex-direction: column;
+        min-height: 100dvh;
+        /* Or 100vh for older browser support */
+    }
+
+    main {
+        /* Or the container for your main content */
+        flex-grow: 1;
+    }
+
+
+    /******************
+    Web page container
+    ******************/
+    div.container {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    /******************
+    Navigation
+    ******************/
+    nav {
+        width: 80%;
+        position: fixed;
+        z-index: 9999;
+    }
+
+    nav ul {
+        background-color: rgb(245, 140, 175);
+        display: flex;
+        justify-content: space-between;
+        line-height: 7em;
+    }
+
+    nav li {
+        width: 10%;
+        list-style-type: none;
+        text-align: center;
+        flex-grow: 0.2;
+    }
+
+    nav li.logo {
+        text-align: left;
+        flex-grow: 0.50;
+    }
+
+    .navigation img {
+        width: 200px;
+        height: 7em;
+        float: inline-start;
+        object-fit: cover;
+    }
+
+    nav li.logo a {
+        padding: 0px;
+    }
+
+    .navigation a {
+        text-decoration: none;
+        border-radius: 20px;
+        color: black;
+        font-weight: 500;
+        padding: 10px;
+    }
+
+    .navigation a:hover {
+        background-color: rgb(213, 64, 114);
+    }
+
+    .barIcon {
+        display: none;
+    }
+
+    .has-submenu {
+        position: relative;
+    }
+
+    /**************************
+    Submenu
+    ***************************/
+    .servicessubmenu {
+        /* Position the submenu relative to the parent li */
+        position: absolute;
+        /* Place the submenu directly below the parent link */
+        top: 100%;
+        left: 0;
+        background-color: rgb(246, 173, 197);
+        width: 100%;
+        /* Hide the submenu by default */
+        display: none;
+    }
+
+    .servicessubmenu li {
+        width: 100%;
+        color: black;
+    }
+
+    /**************************
+    Show the submenu on hover
+    ***************************/
+    .navigation li.has-submenu:hover .servicessubmenu {
+        display: block;
+        width: 100%;
+    }
+
+    .servicessubmenu a:hover {
+        background-color: rgb(242, 153, 182);
+    }
+
+    /******************
+    Main container
+    ******************/
+    .contentarea {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    /******************
+    Background image
+    ******************/
+    .hero {
+        position: relative;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    /******************
+    Tagline
+    ******************/
+    .tagline {
+        color: black;
+        background-color: rgb(246, 173, 197, 0.7);
+        position: absolute;
+        top: 60%;
+        left: 5%;
+        width: 50%;
+        font-size: 16px;
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    /******************
+    Book Trial Button
+    ******************/
+    .buttonBookTrial {
+        position: absolute;
+        bottom: 10%;
+        right: 10%;
+        background-color: rgb(246, 173, 197);
+        padding: 18px 35px;
+        text-align: center;
+        display: inline-block;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-family: inherit;
+    }
+
+    .buttonBookTrial:hover {
+        background-color: rgb(213, 64, 114);
+    }
+
+    /******************
+    Services Preview
+    ******************/
+    .servicesPreview {
+        position: relative;
+    }
+
+    .servicesPreview ul {
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 0px;
+        border: 2px;
+        max-height: 750px;
+        overflow: clip;
+    }
+
+    .servicesPreview li {
+        list-style-type: none;
+        width: 24%;
+    }
+
+    .servicesPreview div {
+        background-color: rgb(247, 240, 244);
+        border: 2px ridge rgb(243, 219, 247);
+        padding: 10px 20px;
+        height: 650px;
+    }
+
+    .servicesPreview h4 {
+        margin: 20px 0px;
+    }
+
+    .servicesPreview img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .servicesPreview p {
+        padding: 10px 0px;
+    }
+
+    .buttonReadMore {
+        position: absolute;
+        bottom: 50px;
+        color: rgb(213, 64, 114);
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 300;
+    }
+
+    .buttonReadMore:hover {
+        font-weight: 500;
+        text-decoration: underline;
+    }
+
+    /******************************
+    Testimonial slideshow content
+    ******************************/
+    .cycle-slideshow {
+        width: 70%;
+        margin: 0 15%;
+    }
+
+    .cycle-slideshow p {
+        color: black;
+        font-size: 15px;
+        text-align: center;
+        font-style: italic;
+    }
+
+    .cycle-slideshow::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+
+    .cycle-slideshow img {
+        float: inline-start;
+        position: relative;
+        border-radius: 50%;
+        padding: 20px;
+        width: 42px;
+    }
+
+    #name {
+        position: relative;
+        top: 25px;
+
+        font-weight: bolder;
+    }
+
+    #profession {
+        color: grey;
+        position: relative;
+        top: 28px;
+    }
+
+    #stars {
+        position: relative;
+        /* top: 15px;
+        left: 80px;*/
+        float: inline-end;
+        color: goldenrod;
+        right: 20px;
+    }
+
+    /******************
+    Slideshow dots
+    ******************/
+    .dot {
+        cursor: pointer;
+        height: 15px;
+        width: 15px;
+        margin: 0 2px;
+        background-color: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        margin-bottom: 50px;
+    }
+
+    .active,
+    .dot:hover {
+        background-color: #717171;
+    }
+
+    /******************
+    Footer
+    ******************/
+    .footer {
+        position: relative;
+        width: 100%;
+        border-top: 2px solid rgb(82, 93, 103);
+    }
+
+    /******************
+    Quick Links Footer
+    ******************/
+    .menuQuickLinks ul {
+        display: flex;
+        justify-content: space-around;
+        width: 80%;
+        margin: 0px auto;
+    }
+
+    .menuQuickLinks li {
+        list-style-type: none;
+        line-height: 7em;
+    }
+
+    .menuQuickLinks img {
+        width: 130px;
+        height: 7em;
+        float: inline-start;
+        object-fit: cover;
+    }
+
+    .menuQuickLinks a {
+        font-weight: bold;
+        text-decoration: none;
+        color: lightslategray;
+        font-size: 16px;
+    }
+
+    .menuQuickLinks a:hover {
+        color: lightslategray;
+        text-decoration: underline;
+    }
+
+    .fab {
+        font-size: 18px;
+        color: #333;
+        margin: 2px 2px;
+    }
+
+    .fab:hover {
+        color: rgb(245, 140, 175);
+    }
+
+    /******************
+    Other links Footer
+    ******************/
+    .otherQuickLinks ul {
+        display: flex;
+        justify-content: space-around;
+        width: 50%;
+        margin: 0 auto;
+    }
+
+    .otherQuickLinks li {
+        list-style-type: none;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .otherQuickLinks a {
+        text-decoration: none;
+        font-size: 12px;
+        color: gray;
+    }
+
+    .otherQuickLinks a:hover {
+        text-decoration: underline;
+    }
+
+    /******************************************************
+    Media Queries
+    ******************************************************/
+    @media screen and (min-width:925px) and (max-width:1200px) {
+        /**********************
+        Responsive Tagline & Button
+        **********************/
+        .tagline {
+            position: absolute;
+            top: 50%;
+        }
+    }
+
+    @media screen and (max-width: 924px) {
+        /**********************
+        Responsive Navigation
+        **********************/
+        .menuItems {
+            display: none;
+        }
+
+
+        .barIcon {
+            display: block;
+        }
+
+        .navigation.responsive {
+            position: absolute;
+            width: 100%;
+            z-index: 9999;
+            display: grid;
+            align-items: flex-start;
+        }
+
+        .navigation.responsive ul {
+            text-align: right;
+        }
+
+        .navigation.responsive li {
+            line-height: 2em;
+        }
+
+        .navigation.responsive .menuItems {
+            display: flex;
+            width: 100%;
+        }
+
+        .contentarea.responsive {
+            position: relative;
+        }
+
+        /**********************
+        Responsive Tagline & Button
+        **********************/
+        .tagline {
+            position: relative;
+            width: 96%;
+            left: 0;
+            padding: 2%;
+        }
+
+        .buttonBookTrial {
+            position: relative;
+            margin: 3% 50%;
+            padding: 13px 20px;
+            width: 80px;
+            font-size: medium;
+        }
+
+        /**********************
+        Responsive Services Preview
+        **********************/
+        .servicesPreview ul {
+            flex-direction: column;
+            max-height: 2500px;
+        }
+
+        .servicesPreview li {
+            width: 100%;
+        }
+
+        .servicesPreview div {
+            height: 400px;
+        }
+
+        .servicesPreview img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .buttonReadMore {
+            position: relative;
+            bottom: 5px;
+        }
+
+        /**********************
+        Responsive Testimonials
+        **********************/
+        #name {
+            font-size: smaller;
+        }
+
+        #profession {
+            font-size: smaller;
+        }
+
+
+        .cycle-slideshow {
+            width: 100%;
+            margin: 0 0;
+        }
+
+        /**********************
+        Responsive Footer
+        **********************/
+        .footer ul {
+            flex-direction: column;
+        }
+
+        .footer li {
+            line-height: 2em;
+        }
+
+        .menuQuickLinks a {
+            font-size: 14px;
+        }
+
+        .otherQuickLinks ul {
+            width: 80%;
+        }
+
+        .otherQuickLinks li {
+            text-align: left;
+            margin-bottom: 0;
+        }
+
+    }

@@ -1,0 +1,98 @@
+    /******************
+   Pricing styling
+    ******************/
+    .pricing {
+        display: flex;
+        justify-content: space-between;
+        color: black;
+        position: relative;
+        width: 100%;
+        max-height: 200%;
+        top: 150px;
+        margin-bottom: 195px;
+    }
+
+    div.private,
+    div.group,
+    div.discussion,
+    div.homework {
+        padding: 10px;
+        border: 2px solid rgb(213, 64, 114);
+        width: 20%;
+    }
+
+    div.private:hover,
+    div.group:hover,
+    div.discussion:hover,
+    div.homework:hover {
+        outline: 6px solid rgb(246, 173, 197);
+    }
+
+
+    .planlist li {
+        list-style-type: none;
+        padding: 10px;
+    }
+
+    .pricing ul li::before {
+        content: "\2705";
+        /* Custom character or emoji */
+        margin-right: 5px;
+        /* Adjust spacing */
+    }
+
+    h1 {
+        padding: 10px;
+        font-weight: 500;
+    }
+
+    h2 {
+        padding: 10px;
+        font-style: italic;
+        font-weight: normal;
+    }
+
+    /******************
+    Book Trial Button
+    ******************/
+    .buttonNow {
+        position: absolute;
+        top: 550px;
+        left: 720px;
+        background-color: rgb(246, 173, 197);
+        padding: 18px 35px;
+        text-align: center;
+        display: inline-block;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-family: inherit;
+        box-shadow: 6px 4px;
+    }
+
+    .buttonNow:hover {
+        background-color: rgb(213, 64, 114);
+    }
+
+    @media screen and (max-width: 924px) {
+
+        .pricing {
+            flex-direction: column;
+            justify-content: space-around;
+        }
+
+        .pricing div {
+            width: 96%;
+        }
+
+        .buttonNow {
+            position: relative;
+            left: 40%;
+            align-items: center;
+            top: 0;
+            display: block;
+            text-decoration: none;
+            margin-bottom: 40px;
+        }
+
+    }
